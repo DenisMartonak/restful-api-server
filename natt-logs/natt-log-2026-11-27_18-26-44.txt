@@ -1,0 +1,7 @@
+[18:26:44][PluginLoader][WARNING] Plugins directory not found.
+[18:26:44][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/restful-api-server-config/-/raw/main/test-config-6.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[18:26:44][NATTCore][INFO] Working directory path: /home/dencho/Code/AP5ST/restful-api-server
+[18:26:44][NATTCore][INFO] Start loading of the configuration file ...
